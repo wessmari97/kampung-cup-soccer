@@ -1,8 +1,8 @@
 # Kampung Cup: Super Shot Soccer
 
-[![make.fun competition](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![make.fun rank](https://make.fun/badge/rank/wessmari97/kampung-cup-soccer.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![make.fun reward](https://make.fun/badge/reward/wessmari97/kampung-cup-soccer.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/wessmari97/kampung-cup-soccer/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/wessmari97/kampung-cup-soccer/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 Arcade street soccer 3v3 for the [Best Soccer Game bounty](https://make.fun/bounty/best-soccer-game-20261207-1600) on make.fun — a complete match on a marked pitch: two goals, two kits, a scoreboard, a 2:00 clock that ends the match, and a crowd that rises to its feet.
 
